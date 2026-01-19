@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<title>Ludo Board (Basic HTML)</title>
+</head>
+<body>
+
+<table border="1" style="border-collapse: collapse; width: 450px; height: 450px;">
+    <!-- Top Row (Green Base, Middle Path, Yellow Base) -->
+    <tr>
+        <td colspan="6" rowspan="6" style="background-color: green; text-align: center;">
+            <!-- Green Base Area -->
+            <div style="width: 150px; height: 150px; border: 1px solid black; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 20px;">
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+            </div>
+        </td>
+        <!-- Middle Column (Top Path) -->
+        <td style="width: 25px; height: 25px; border: 1px solid black;"></td>
+        <td style="width: 25px; height: 25px; border: 1px solid black; background-color: yellow;"></td>
+        <td style="width: 25px; height: 25px; border: 1px solid black;"></td>
+        <!-- Yellow Base Area (Placeholder for structure) -->
+        <td colspan="6" rowspan="6" style="background-color: yellow; text-align: center;">
+            <div style="width: 150px; height: 150px; border: 1px solid black; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 20px;">
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+            </div>
+        </td>
+    </tr>
+    <!-- Rest of Top Middle Path Rows -->
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: yellow;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: yellow;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: yellow;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: yellow;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: yellow;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+
+    <!-- Middle Row (Left Path, Center Home, Right Path) -->
+    <tr>
+        <!-- Green Path Left -->
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: green;"></td>
+        <!-- Center Home -->
+        <td colspan="3" rowspan="3" style="background-color: white; text-align: center;">
+            <!-- Home Triangle Placeholder -->
+            <div style="width: 0; height: 0; border-left: 50px solid transparent; border-right: 50px solid transparent; border-bottom: 86.6px solid white; margin: auto;"></div>
+        </td>
+        <!-- Blue Path Right -->
+        <td style="border: 1px solid black; background-color: blue;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <!-- Center Middle Row -->
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: green;"></td>
+        <td style="border: 1px solid black; background-color: green;"></td>
+        <td style="border: 1px solid black; background-color: green;"></td>
+        <td style="border: 1px solid black; background-color: green;"></td>
+        <td style="border: 1px solid black; background-color: green;"></td>
+        <!-- Blue Path Right -->
+        <td style="border: 1px solid black; background-color: blue;"></td>
+        <td style="border: 1px solid black; background-color: blue;"></td>
+        <td style="border: 1px solid black; background-color: blue;"></td>
+        <td style="border: 1px solid black; background-color: blue;"></td>
+        <td style="border: 1px solid black; background-color: blue;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <!-- Bottom Middle Row -->
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <!-- Blue Path Right -->
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+
+    <!-- Bottom Row (Red Base, Middle Path, Blue Base) -->
+    <tr>
+        <!-- Red Base Area (Placeholder for structure) -->
+        <td colspan="6" rowspan="6" style="background-color: red; text-align: center;">
+            <div style="width: 150px; height: 150px; border: 1px solid black; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 20px;">
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+            </div>
+        </td>
+        <!-- Middle Column (Bottom Path) -->
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: red;"></td>
+        <td style="border: 1px solid black;"></td>
+        <!-- Blue Base Area (Placeholder for structure) -->
+        <td colspan="6" rowspan="6" style="background-color: blue; text-align: center;">
+            <div style="width: 150px; height: 150px; border: 1px solid black; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 20px;">
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+                <div style="width: 50px; height: 50px; background-color: white; border-radius: 50%;"></div>
+            </div>
+        </td>
+    </tr>
+    <!-- Rest of Bottom Middle Path Rows -->
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: red;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: red;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: red;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: red;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black;"></td>
+        <td style="border: 1px solid black; background-color: red;"></td>
+        <td style="border: 1px solid black;"></td>
+    </tr>
+</table>
+
+</body>
+</html>
+</body>
+</html>
