@@ -1,0 +1,22 @@
+p {
+    color: brown;
+}
+
+p{
+    color: blueviolet;
+}
+
+#first {
+    color: black;
+    font-size: 40px;
+}
+#second {
+    color: red;
+    font-size: 30px;
+}
+#third {
+    color: black;
+    font-size: x-large;
+    font-weight: 800;
+}
+
